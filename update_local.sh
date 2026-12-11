@@ -17,7 +17,7 @@ COLOR_BLUE='\033[0;34m'
 COLOR_CYAN='\033[0;36m'
 COLOR_BOLD='\033[1m'
 
-TOTAL_STEPS=6
+TOTAL_STEPS=5
 CURRENT_STEP=0
 
 print_header() {
@@ -52,16 +52,19 @@ fi
 print_header "🔄 Обновление сервиса: $SERVICE_NAME.service"
 echo -e "${COLOR_CYAN}Папка:${COLOR_RESET} /opt/$SERVICE_FOLDER/"
 
+cd /opt/$SERVICE_FOLDER/
+print_step "Скачивание новой версии бота (сервис пока работает)"
+yes | wget -O /opt/$SERVICE_FOLDER/new_ver.zip https://raw.githubusercontent.com/ksandric/hamster-bot/refs/heads/master/hb_linux-x64.zip
+print_ok "Архив скачан"
+
 print_step "Остановка сервиса"
 sudo systemctl stop $SERVICE_NAME.service
 print_ok "Сервис остановлен"
 
-cd /opt/$SERVICE_FOLDER/
-print_step "Скачивание новой версии бота"
-yes | wget -O /opt/$SERVICE_FOLDER/new_ver.zip https://raw.githubusercontent.com/ksandric/hamster-bot/refs/heads/master/hb_linux-x64.zip
-print_ok "Архив скачан"
 print_step "Распаковка архива с заменой файлов"
-yes | sudo apt install unzip
+if ! command -v unzip >/dev/null 2>&1; then
+    yes | sudo apt install unzip
+fi
 yes A | unzip -u new_ver.zip -x settings_program.json
 print_ok "Файлы обновлены"
 print_step "Удаление файла архива"
@@ -72,4 +75,4 @@ print_step "Рестарт сервиса (бота): $SERVICE_NAME.service"
 sudo systemctl restart $SERVICE_NAME.service
 print_ok "Готово!"
 print_header "Log"
-sudo journalctl --follow -u $SERVICE_NAME.service
+sudo journalctl -u $SERVICE_NAME.service -n 50 --no-pager

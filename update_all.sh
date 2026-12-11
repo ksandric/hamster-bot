@@ -80,9 +80,27 @@ extract_working_dir() {
         | sed -E 's/^[[:space:]]*WorkingDirectory=//; s/[[:space:]]+$//; s/^"//; s/"$//'
 }
 
-resolve_download_url() {
-    echo "$HB_URL"
-}
+if ! command -v unzip >/dev/null 2>&1; then
+    echo
+    echo "Installing unzip"
+    yes | sudo apt install unzip
+fi
+
+# Скачиваем архив один раз, пока сервисы работают
+TMP_DIR="$(mktemp -d)"
+trap 'rm -rf "$TMP_DIR"' EXIT
+ZIP_PATH="$TMP_DIR/new_ver.zip"
+
+echo
+echo "Downloading archive: $HB_URL"
+if ! wget -O "$ZIP_PATH" "$HB_URL"; then
+    echo "Error: download failed, nothing was stopped or changed."
+    exit 1
+fi
+if ! unzip -tq "$ZIP_PATH" >/dev/null 2>&1; then
+    echo "Error: downloaded archive is broken, nothing was stopped or changed."
+    exit 1
+fi
 
 echo
 echo "Updating running services sequentially:"
@@ -109,24 +127,15 @@ for i in "${!RUNNING_SERVICES[@]}"; do
         continue
     fi
 
-    zip_url="$(resolve_download_url "$service" "$working_dir")"
-    zip_path="$working_dir/new_ver.zip"
-
     echo "[$((i + 1))/${#RUNNING_SERVICES[@]}] WorkingDirectory: $working_dir"
-    echo "[$((i + 1))/${#RUNNING_SERVICES[@]}] Download URL: $zip_url"
 
     echo "[$((i + 1))/${#RUNNING_SERVICES[@]}] Stopping $service"
     sudo systemctl stop "$service"
 
-    echo "[$((i + 1))/${#RUNNING_SERVICES[@]}] Downloading archive"
-    yes | wget -O "$zip_path" "$zip_url"
-
     echo "[$((i + 1))/${#RUNNING_SERVICES[@]}] Unpacking archive"
-    yes | sudo apt install unzip
-    (cd "$working_dir" && yes A | unzip -u new_ver.zip -x settings_program.json)
-
-    echo "[$((i + 1))/${#RUNNING_SERVICES[@]}] Removing archive"
-    rm -rf "$zip_path"
+    if ! yes A | unzip -u "$ZIP_PATH" -d "$working_dir" -x settings_program.json; then
+        echo "[$((i + 1))/${#RUNNING_SERVICES[@]}] Error: unpacking failed in $working_dir"
+    fi
 
     if [ -f "$working_dir/hb_c" ]; then
         chmod +x "$working_dir/hb_c"
