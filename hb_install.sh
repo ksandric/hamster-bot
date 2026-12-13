@@ -49,7 +49,13 @@ UNZIP_EXCLUDE=()
 if [ -f "$JSON_FILE" ]; then
     UNZIP_EXCLUDE=(-x "$JSON_FILE")
 fi
-unzip -o new_ver.zip ${UNZIP_EXCLUDE[@]+"${UNZIP_EXCLUDE[@]}"} || { rm -f new_ver.zip; die "не удалось распаковать архив"; }
+# Коды 1 (предупреждения) и 11 (исключенный файл не найден в архиве) не считаем ошибкой
+UNZIP_RC=0
+unzip -o new_ver.zip ${UNZIP_EXCLUDE[@]+"${UNZIP_EXCLUDE[@]}"} || UNZIP_RC=$?
+if [ "$UNZIP_RC" -ne 0 ] && [ "$UNZIP_RC" -ne 1 ] && [ "$UNZIP_RC" -ne 11 ]; then
+    rm -f new_ver.zip
+    die "не удалось распаковать архив (код unzip: $UNZIP_RC)"
+fi
 echo "Удаление файла архива"
 rm -f new_ver.zip
 
