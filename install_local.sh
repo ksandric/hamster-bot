@@ -162,8 +162,7 @@ SERVICE_PATH="/usr/lib/systemd/system/$SERVICE_NAME.service"
 
 SERVICE_CONTENT="[Unit]
 Description=hamster-bot-$SERVICE_NAME
-After=network-online.target
-Wants=network-online.target
+After=multi-user.target
 [Service]
 Environment=\"DOTNET_BUNDLE_EXTRACT_BASE_DIR=%h/.net\"
 Type=simple
