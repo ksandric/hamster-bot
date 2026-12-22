@@ -63,29 +63,33 @@ New to algo trading? Read the [beginner guide](https://hamster-bot.com/en/start?
     <td align="center" width="25%"><img src="docs/img/exchanges/bybit.png" height="32" alt="Bybit"><br><a href="https://hamster-bot.com/en/exchange/bybit"><b>Bybit</b></a></td>
     <td align="center" width="25%"><img src="docs/img/exchanges/binance.png" height="32" alt="Binance"><br><a href="https://hamster-bot.com/en/exchange/binance"><b>Binance</b></a><br><sub><a href="https://t.me/bothamster/287">API broker</a></sub></td>
     <td align="center" width="25%"><img src="docs/img/exchanges/okex.png" height="32" alt="OKX"><br><a href="https://hamster-bot.com/en/exchange/okx"><b>OKX</b></a></td>
-    <td align="center" width="25%"><img src="docs/img/exchanges/mexc.png" height="32" alt="MEXC"><br><b>MEXC</b></td>
+    <td align="center" width="25%"><img src="docs/img/exchanges/mexc.png" height="32" alt="MEXC"><br><a href="https://hamster-bot.com/en/exchange/mexc"><b>MEXC</b></a></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/img/exchanges/bingx.png" height="32" alt="BingX"><br><a href="https://hamster-bot.com/en/exchange/bingx"><b>BingX</b></a></td>
-    <td align="center"><img src="docs/img/exchanges/bitmex.png" height="32" alt="BitMEX"><br><b>BitMEX</b></td>
-    <td align="center"><img src="docs/img/exchanges/huobi.png" height="32" alt="HTX"><br><b>HTX</b></td>
-    <td align="center"><img src="docs/img/exchanges/kucoin.png" height="32" alt="KuCoin"><br><b>KuCoin</b></td>
+    <td align="center"><a href="https://hamster-bot.com/en/exchange/bitunix"><b>Bitunix</b></a></td>
+    <td align="center"><img src="docs/img/exchanges/huobi.png" height="32" alt="HTX"><br><a href="https://hamster-bot.com/en/exchange/htx"><b>HTX</b></a></td>
+    <td align="center"><img src="docs/img/exchanges/kucoin.png" height="32" alt="KuCoin"><br><a href="https://hamster-bot.com/en/exchange/kucoin"><b>KuCoin</b></a></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/img/exchanges/gate.png" height="32" alt="Gate.io"><br><b>Gate.io</b></td>
+    <td align="center"><img src="docs/img/exchanges/gate.png" height="32" alt="Gate.io"><br><a href="https://hamster-bot.com/en/exchange/gate"><b>Gate.io</b></a></td>
     <td align="center"><img src="docs/img/exchanges/bitget.png" height="32" alt="Bitget"><br><a href="https://hamster-bot.com/en/exchange/bitget"><b>Bitget</b></a></td>
-    <td align="center"><img src="docs/img/exchanges/phemex.png" height="32" alt="Phemex"><br><b>Phemex</b></td>
-    <td align="center"><img src="docs/img/exchanges/weex.png" height="32" alt="WEEX"><br><b>WEEX</b></td>
+    <td align="center"><img src="docs/img/exchanges/phemex.png" height="32" alt="Phemex"><br><a href="https://hamster-bot.com/en/exchange/phemex"><b>Phemex</b></a></td>
+    <td align="center"><img src="docs/img/exchanges/weex.png" height="32" alt="WEEX"><br><a href="https://hamster-bot.com/en/exchange/weex"><b>WEEX</b></a></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/img/exchanges/backpack.png" height="32" alt="Backpack"><br><b>Backpack</b></td>
+    <td align="center"><img src="docs/img/exchanges/backpack.png" height="32" alt="Backpack"><br><a href="https://hamster-bot.com/en/exchange/backpack"><b>Backpack</b></a></td>
     <td align="center"><img src="docs/img/exchanges/btse.png" height="32" alt="BTSE"><br><a href="https://hamster-bot.com/en/exchange/btse"><b>BTSE</b></a></td>
     <td align="center"><img src="docs/img/exchanges/hyperliquid.png" height="32" alt="Hyperliquid"><br><a href="https://hamster-bot.com/en/exchange/hyperliquid"><b>Hyperliquid</b></a></td>
     <td align="center"><img src="docs/img/exchanges/tiger.png" height="32" alt="Tiger"><br><b>Tiger</b><br><sub>broker for Bybit, Binance</sub></td>
   </tr>
 </table>
 
+Also supported: [LBank](https://hamster-bot.com/en/exchange/lbank), [Bitfinex](https://hamster-bot.com/en/exchange/bitfinex), [Aster](https://hamster-bot.com/en/exchange/aster), [Pionex](https://hamster-bot.com/en/exchange/pionex), [WhiteBIT](https://hamster-bot.com/en/exchange/whitebit), [Toobit](https://hamster-bot.com/en/exchange/toobit), [Coinbase](https://hamster-bot.com/en/exchange/coinbase).
+
 Details and API key setup are at [hamster-bot.com/en/exchange](https://hamster-bot.com/en/exchange). If you open an exchange account, using the referral links on the website supports the project.
+
+**Partnerships that are now history.** hamster-bot has been running since 2018 and has outlived two exchanges it was an official partner of: **FTX** ([trading integration](https://web.archive.org/web/20221126170138/https://help.ftx.com/hc/ru/articles/360037912451-%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-FTX), closed in November 2022) and **BitMEX** ([joint trading campaign](https://web.archive.org/web/20250121174420/https://www.bitmex.com/partners/hamsterbot-trading-campaign), [blog post](https://web.archive.org/web/20231208225023/https://blog.bitmex.com/bitmex-x-hamster-bot-automated-trading-with-just-a-few-clicks/), closed on 23 September 2026).
 
 ---
 
@@ -245,7 +249,7 @@ Combine strategies into your own portfolio. Optional auto-rebalancing lets strat
 - **The same production code.** The backtest runs the code the bot trades with, not a rewrite of the logic.
 - **Simulation inside the candle.** The strategy is called on every change of the forming candle, so trailing stops, order moves and exits inside a candle are modelled.
 - **Realistic costs.** Maker and taker fees, slippage and delay of market and stop orders, funding, limit fills capped by candle volume.
-- **Automatic data download.** Bybit, Binance, MEXC and BitMEX, or your own CSV data.
+- **Automatic data download.** Bybit, Binance, OKX, Gate and the bot's other crypto exchanges (history depth depends on the exchange), or your own CSV data.
 - **Interactive HTML report.** Equity curve, monthly heatmap, trade charts for each pair and 50+ metrics: Sharpe, Sortino, Calmar, CAGR, Recovery Factor and more.
 - **Overfitting checks.** Monte Carlo on trades, PnL without the best trades and the best pair, top 5 drawdowns, MAE/MFE, results by market regime.
 - **Parameter optimizer.** Search any settings on all CPU cores, with Monte Carlo sampling for huge spaces. Results come as a table, heatmaps and 3D surfaces.

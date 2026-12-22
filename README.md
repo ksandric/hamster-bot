@@ -46,29 +46,33 @@
     <td align="center" width="25%"><img src="docs/img/exchanges/bybit.png" height="32" alt="Bybit"><br><a href="https://hamster-bot.com/ru/exchange/bybit"><b>Bybit</b></a></td>
     <td align="center" width="25%"><img src="docs/img/exchanges/binance.png" height="32" alt="Binance"><br><a href="https://hamster-bot.com/ru/exchange/binance"><b>Binance</b></a><br><sub><a href="https://t.me/bothamster/287">API broker</a></sub></td>
     <td align="center" width="25%"><img src="docs/img/exchanges/okex.png" height="32" alt="OKX"><br><a href="https://hamster-bot.com/ru/exchange/okx"><b>OKX</b></a></td>
-    <td align="center" width="25%"><img src="docs/img/exchanges/mexc.png" height="32" alt="MEXC"><br><b>MEXC</b></td>
+    <td align="center" width="25%"><img src="docs/img/exchanges/mexc.png" height="32" alt="MEXC"><br><a href="https://hamster-bot.com/ru/exchange/mexc"><b>MEXC</b></a></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/img/exchanges/bingx.png" height="32" alt="BingX"><br><a href="https://hamster-bot.com/ru/exchange/bingx"><b>BingX</b></a></td>
-    <td align="center"><img src="docs/img/exchanges/bitmex.png" height="32" alt="BitMEX"><br><b>BitMEX</b></td>
-    <td align="center"><img src="docs/img/exchanges/huobi.png" height="32" alt="HTX"><br><b>HTX</b></td>
-    <td align="center"><img src="docs/img/exchanges/kucoin.png" height="32" alt="KuCoin"><br><b>KuCoin</b></td>
+    <td align="center"><a href="https://hamster-bot.com/ru/exchange/bitunix"><b>Bitunix</b></a></td>
+    <td align="center"><img src="docs/img/exchanges/huobi.png" height="32" alt="HTX"><br><a href="https://hamster-bot.com/ru/exchange/htx"><b>HTX</b></a></td>
+    <td align="center"><img src="docs/img/exchanges/kucoin.png" height="32" alt="KuCoin"><br><a href="https://hamster-bot.com/ru/exchange/kucoin"><b>KuCoin</b></a></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/img/exchanges/gate.png" height="32" alt="Gate.io"><br><b>Gate.io</b></td>
+    <td align="center"><img src="docs/img/exchanges/gate.png" height="32" alt="Gate.io"><br><a href="https://hamster-bot.com/ru/exchange/gate"><b>Gate.io</b></a></td>
     <td align="center"><img src="docs/img/exchanges/bitget.png" height="32" alt="Bitget"><br><a href="https://hamster-bot.com/ru/exchange/bitget"><b>Bitget</b></a></td>
-    <td align="center"><img src="docs/img/exchanges/phemex.png" height="32" alt="Phemex"><br><b>Phemex</b></td>
-    <td align="center"><img src="docs/img/exchanges/weex.png" height="32" alt="WEEX"><br><b>WEEX</b></td>
+    <td align="center"><img src="docs/img/exchanges/phemex.png" height="32" alt="Phemex"><br><a href="https://hamster-bot.com/ru/exchange/phemex"><b>Phemex</b></a></td>
+    <td align="center"><img src="docs/img/exchanges/weex.png" height="32" alt="WEEX"><br><a href="https://hamster-bot.com/ru/exchange/weex"><b>WEEX</b></a></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/img/exchanges/backpack.png" height="32" alt="Backpack"><br><b>Backpack</b></td>
+    <td align="center"><img src="docs/img/exchanges/backpack.png" height="32" alt="Backpack"><br><a href="https://hamster-bot.com/ru/exchange/backpack"><b>Backpack</b></a></td>
     <td align="center"><img src="docs/img/exchanges/btse.png" height="32" alt="BTSE"><br><a href="https://hamster-bot.com/ru/exchange/btse"><b>BTSE</b></a></td>
     <td align="center"><img src="docs/img/exchanges/hyperliquid.png" height="32" alt="Hyperliquid"><br><a href="https://hamster-bot.com/ru/exchange/hyperliquid"><b>Hyperliquid</b></a></td>
     <td align="center"><img src="docs/img/exchanges/tiger.png" height="32" alt="Tiger"><br><b>Tiger</b><br><sub>broker Bybit, Binance</sub></td>
   </tr>
 </table>
 
+Также поддерживаются: [LBank](https://hamster-bot.com/ru/exchange/lbank), [Bitfinex](https://hamster-bot.com/ru/exchange/bitfinex), [Aster](https://hamster-bot.com/ru/exchange/aster), [Pionex](https://hamster-bot.com/ru/exchange/pionex), [WhiteBIT](https://hamster-bot.com/ru/exchange/whitebit), [Toobit](https://hamster-bot.com/ru/exchange/toobit), [Coinbase](https://hamster-bot.com/ru/exchange/coinbase).
+
 Подробности по каждой бирже, партнёрские программы и листинги — на странице [hamster-bot.com/ru/exchange](https://hamster-bot.com/ru/exchange). Пожалуйста, используйте реферальные ссылки с сайта при регистрации на бирже — так вы поддерживаете проект.
+
+**Партнёрства, которые остались в истории.** hamster-bot работает с 2018 года и пережил две биржи, на которых был официальным партнёром: **FTX** ([торговая интеграция](https://web.archive.org/web/20221126170138/https://help.ftx.com/hc/ru/articles/360037912451-%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-FTX), биржа закрылась в ноябре 2022 года) и **BitMEX** ([совместная торговая кампания](https://web.archive.org/web/20250121174420/https://www.bitmex.com/partners/hamsterbot-trading-campaign), [статья в блоге](https://web.archive.org/web/20231208225023/https://blog.bitmex.com/bitmex-x-hamster-bot-automated-trading-with-just-a-few-clicks/), биржа закрылась 23 сентября 2026 года).
 
 ---
 
@@ -253,7 +257,7 @@ codesign --force --sign - ./hb_c   # локальная подпись
 - **Тот же продакшн-код.** Бэктест прогоняет тот же код, на котором бот торгует в реальном времени: стратегии, сервис позиций, лимитер позиций, опции аккаунта. Никакого переписывания логики под тестер.
 - **Честная симуляция внутри свечи.** Стратегия вызывается по каждому изменению формирующейся свечи — трейлинги, перестановки ордеров и выходы внутри свечи работают как на реальных торгах.
 - **Реалистичные издержки.** Комиссии мейкера/тейкера, проскальзывание и задержка маркет- и стоп-ордеров, фандинг, ограничение исполнения лимиток объёмом свечи.
-- **Данные скачиваются автоматически.** Bybit, Binance, MEXC, BitMEX — за любой исторический период; можно подключить свои данные в CSV.
+- **Данные скачиваются автоматически.** Bybit, Binance, OKX, Gate и другие криптобиржи бота (глубина истории зависит от биржи); можно подключить свои данные в CSV.
 - **Подробный интерактивный HTML-отчёт.** Кривая эквити, тепловая карта доходности по месяцам, графики сделок по каждой паре и 50+ метрик: Sharpe, Sortino, Calmar, CAGR, Recovery Factor, серии побед/поражений, загрузка депозита и др.
 - **Проверка на подгонку.** Монте-Карло по сделкам, PnL без лучших сделок и без лучшей пары, топ-5 просадок, MAE/MFE каждой сделки, результат по часам, дням недели и режимам рынка, расстояние до ликвидации.
 - **Оптимизатор параметров.** Перебор любых настроек бота, стратегий, аккаунта и самого тестера. Параллельные прогоны на всех ядрах, Monte Carlo выборка для огромных пространств параметров, подбор портфеля пар без повторов. Результаты — в сводной таблице, на тепловых картах и 3D Surface.
