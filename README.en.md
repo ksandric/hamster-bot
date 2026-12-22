@@ -89,7 +89,7 @@ Also supported: [LBank](https://hamster-bot.com/en/exchange/lbank), [Bitfinex](h
 
 Details and API key setup are at [hamster-bot.com/en/exchange](https://hamster-bot.com/en/exchange). If you open an exchange account, using the referral links on the website supports the project.
 
-**Partnerships that are now history.** hamster-bot has been running since 2018 and has outlived two exchanges it was an official partner of: **FTX** ([trading integration](https://web.archive.org/web/20221126170138/https://help.ftx.com/hc/ru/articles/360037912451-%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-FTX), closed in November 2022) and **BitMEX** ([joint trading campaign](https://web.archive.org/web/20250121174420/https://www.bitmex.com/partners/hamsterbot-trading-campaign), [blog post](https://web.archive.org/web/20231208225023/https://blog.bitmex.com/bitmex-x-hamster-bot-automated-trading-with-just-a-few-clicks/), closed on 23 September 2026).
+**Partnerships that are now history.** hamster-bot has been running since 2018 and has outlived two exchanges it was an official partner of: **FTX** (trading integration, closed in November 2022) and **BitMEX** (joint trading campaign, blog post, closed on 23 September 2026).
 
 ---
 
