@@ -8,6 +8,8 @@
 
 На рынке с 2018 года. Бесплатный. Работает на вашем компьютере или сервере.
 
+[English](README.en.md) · **Русский**
+
 [![Сайт](https://img.shields.io/badge/сайт-hamster--bot.com-f5a000?style=for-the-badge)](https://hamster-bot.com/ru/bot)
 [![Telegram](https://img.shields.io/badge/Telegram-канал-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/bothamster)
 [![YouTube](https://img.shields.io/badge/YouTube-@hamster--bot-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@hamster-bot)
@@ -33,7 +35,7 @@
 - **20+ стратегий** — трендовые, контртрендовые, пробойные, возврат к среднему, сигналы TradingView.
 - **Встроенный тиковый портфельный бэктестер** с оптимизатором параметров, тепловыми картами и 3D Surface.
 - **WEB-интерфейс, HTTP API и MCP-сервер** — управляйте ботом из браузера, скриптов или ИИ-ассистента (Claude и другие MCP-клиенты).
-- **Бесплатный.** Либо удобный готовый сервис на ваш выбор.
+- **Бесплатный.** Не хотите ставить сами — есть [онлайн-версия](https://hamster-bot.com/ru/online?utm_source=github&utm_medium=readme) на нашем сервере: 14 дней бесплатно, далее от 19 USDT в месяц.
 
 ---
 
@@ -225,10 +227,10 @@ codesign --force --sign - ./hb_c   # локальная подпись
 
 | Тип | Стратегии |
 |---|---|
-| **Трендовые / пробойные** | [ZigZag (ZZ, ZZ-2, ZZ-6)](https://hamster-bot.com/ru/algo/zigzag), [ZigZag Double](https://hamster-bot.com/ru/algo/zigzag-double), [Donchian Channel](https://hamster-bot.com/ru/algo/donchianchannel), [Channel Close Strategy](https://hamster-bot.com/ru/algo/tv-ccs), [RiskTurtle](https://hamster-bot.com/ru/algo/riskturtle), [Moving Average Crossover](https://hamster-bot.com/ru/algo/movingaveragecrossover), [Squeeze](https://hamster-bot.com/ru/algo/squeeze), [RSI Pullback](https://hamster-bot.com/ru/algo/rsipullback), [DoubleDragon](https://hamster-bot.com/ru/algo/doubledragon) |
-| **Контртрендовые / возврат к среднему** | [MRS](https://hamster-bot.com/ru/algo/mrs), [MRS2](https://hamster-bot.com/ru/algo/mrs2), [MRS3](https://hamster-bot.com/ru/algo/mrs3), [HiDeep](https://hamster-bot.com/ru/algo/hideep), [RedFlag](https://hamster-bot.com/ru/algo/redflag), [SmartProfit](https://hamster-bot.com/ru/algo/smartprofit), [ShadowOverlap](https://hamster-bot.com/ru/algo/shadowoverlap), [TV MAPM](https://hamster-bot.com/ru/algo/tv-mapm), [MZ](https://hamster-bot.com/ru/algo/mz) |
+| **Трендовые / пробойные** | [ZigZag (ZZ, ZZ-2, ZZ-6)](https://hamster-bot.com/ru/algo/zigzag), [ZigZag Double](https://hamster-bot.com/ru/algo/zigzag-double), [Donchian Channel](https://hamster-bot.com/ru/algo/donchianchannel), Channel Close Strategy, [RiskTurtle](https://hamster-bot.com/ru/algo/riskturtle), [Moving Average Crossover](https://hamster-bot.com/ru/algo/movingaveragecrossover), [Squeeze](https://hamster-bot.com/ru/algo/squeeze), [RSI Pullback](https://hamster-bot.com/ru/algo/rsipullback), [DoubleDragon](https://hamster-bot.com/ru/algo/doubledragon) |
+| **Контртрендовые / возврат к среднему** | [MRS](https://hamster-bot.com/ru/algo/mrs), [MRS2](https://hamster-bot.com/ru/algo/mrs2), [MRS3](https://hamster-bot.com/ru/algo/mrs3), [HiDeep](https://hamster-bot.com/ru/algo/hideep), [RedFlag](https://hamster-bot.com/ru/algo/redflag), SmartProfit, ShadowOverlap, TV MAPM, MZ |
 | **Сигналы TradingView** | [TradingView Alerts / Webhook](https://hamster-bot.com/ru/algo) |
-| **Прочее** | [Volume Market](https://hamster-bot.com/ru/algo/volumemarket) (набор торгового объёма), [Close Position Delete Orders](https://hamster-bot.com/ru/algo/closepositiondeleteorders) |
+| **Прочее** | Volume Market (набор торгового объёма), [Close Position Delete Orders](https://hamster-bot.com/ru/algo/closepositiondeleteorders) |
 
 📖 [Описание всех стратегий →](https://hamster-bot.com/ru/algo)
 
