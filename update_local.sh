@@ -156,6 +156,33 @@ hb_wait_active() {
 }
 # --- Конец общего блока ---
 
+# --- Зависшие обновления: одинаковый блок в update_local.sh и update_all.sh ---
+# Старые версии скрипта заканчивались "journalctl --follow": запущенные из панели бота (systemd-run), они не завершались
+# никогда. Останавливаются только юниты run-*.service со скриптом обновления, которые уже дошли до этого просмотра лога.
+# Идущее сейчас обновление (в том числе соседнего бота) и сами боты не затрагиваются.
+hb_stop_stale_updates() {
+    local unit pid stopped=0
+    command -v systemctl >/dev/null 2>&1 || return 0
+    while read -r unit; do
+        [ -n "$unit" ] || continue
+        # Свой собственный юнит
+        grep -qF "/$unit" /proc/self/cgroup 2>/dev/null && continue
+        case "$(systemctl show -p Description --value "$unit" 2>/dev/null)" in
+            *hamster-bot*update_local.sh*) ;;
+            *) continue ;;
+        esac
+        for pid in $(pgrep -f 'journalctl (--follow|-f) -u ' 2>/dev/null); do
+            if grep -qF "/$unit" "/proc/$pid/cgroup" 2>/dev/null; then
+                $SUDO systemctl stop "$unit" < /dev/null >/dev/null 2>&1 && stopped=$((stopped + 1))
+                break
+            fi
+        done
+    done < <(systemctl list-units 'run-*.service' --state=running --no-legend --plain --no-pager 2>/dev/null | awk '{print $1}')
+    [ "$stopped" -eq 0 ] || echo "✔ Остановлено зависших процессов прошлых обновлений: $stopped"
+    return 0
+}
+# --- Конец блока ---
+
 # Проверяем, найден ли сервис
 if [ -z "$SERVICE_NAME" ]; then
     print_error "Ошибка: Не найден .service-файл для папки '$SERVICE_FOLDER' в /usr/lib/systemd/system/"
@@ -202,5 +229,6 @@ if hb_wait_active "$SERVICE_NAME.service"; then
 else
     print_warn "Сервис $SERVICE_NAME.service не запустился или перезапускается, смотрите лог ниже"
 fi
+hb_stop_stale_updates
 print_header "Log"
 $SUDO journalctl -u "$SERVICE_NAME.service" -n 50 --no-pager
